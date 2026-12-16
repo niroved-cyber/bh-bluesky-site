@@ -1,0 +1,471 @@
+/* Calm luxury theme, shared by index.html, en.html and guides.html. Loaded after each page's own styles.
+   VOICE quiet, confident, premium: a clear blue sky over a still sea, like the logo
+   IDEA the view from the deck on a calm morning: pale sky above, deep sea below, one elegant ship
+   COLOUR white and pale sky, brand blue #004AAD as the one strong colour, deep sea #0b3f86; no orange
+   TYPE Frank Ruhl Libre 500 (Hebrew + Latin serif) for headings, Assistant 300/400 for text
+   LAYOUT full-bleed photo hero (aerial ship on deep sea), photo band from the deck, photos in warehouse, cars and join; free Unsplash photos in img/ */
+:root{--bg:light-dark(#fbfdff,#071b33);--ink:light-dark(#0d2542,#e9f1fb);--soft:light-dark(#566d89,#a9bdd6);--blue:#004aad;--deep:light-dark(#0a3d85,#0a2850);--sky:light-dark(#f0f6fd,#0c2747);--line:light-dark(#dbe6f2,#22416b);--acc:light-dark(#004aad,#9cc8ff);--card:light-dark(#ffffff,#0d2343);--warn:light-dark(#f2f7fd,#10294a);--sea:#0b3f86}
+body{font-family:Assistant,"Segoe UI",Arial,sans-serif;font-weight:400}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:0;line-height:1.15}
+h2{font-weight:500}
+h3{font-weight:500}
+.facts b,.kb b,.steps b,.card b{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:500}
+.eta b{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:500;color:var(--acc)}
+.draft{background:var(--sky);color:var(--soft);font-weight:400;border-bottom:1px solid var(--line)}
+nav{background:color-mix(in srgb,var(--bg) 94%,transparent)}
+.logo{box-shadow:0 0 0 1px var(--line)}
+.btn{font-weight:600;letter-spacing:.01em}
+.btn.pri,a.btn:not(.ghost){background:var(--blue);color:#fff}
+.btn.pri:hover,a.btn:not(.ghost):hover{background:#0b5bd0}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.links a:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hero.sky{background:linear-gradient(180deg,rgba(2,22,54,.82) 0%,rgba(2,22,54,.55) 38%,rgba(2,22,54,0) 62%),url(img/hero.jpg) center 8%/cover;color:#fff;min-height:min(86svh,820px);padding-bottom:clamp(28px,4vw,56px)}
+.hero.sky h1{color:#fff;font-weight:500;font-size:clamp(38px,5.2vw,66px);text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero.sky .lead{color:#e4eefb}
+.hero.sky .btn.ghost{color:#fff;border-width:1.5px;background:rgba(255,255,255,.08);backdrop-filter:blur(4px)}
+.hero.sky .btn.pri{background:#fff;color:#0b2f66}
+.hero.sky .btn.pri:hover{background:#e8f1fc}
+.facts{background:var(--sea);border-top:0}
+.facts span{color:#c9dcf3}
+.svc,.route,.steps li,.kb a,.card{border-radius:14px;box-shadow:0 1px 2px #0b3f860d}
+.svc.feat,.steps li:last-child{border:1.5px solid var(--blue)}
+.locs span{background:transparent;color:var(--acc);border:1px solid currentColor;font-weight:600}
+.locs span::before{background:#5b9be0}
+.owner{background:linear-gradient(180deg,#0a2d5e,#0b3f86)}
+.creds li{background:#ffffff10;border-inline-start:2px solid #9cc8ff;font-weight:400}
+.join{background:linear-gradient(180deg,var(--sea),#062a5c)}
+.promo{background:#ffffff1f;color:#fff;border:1px solid #ffffff55;font-weight:600}
+.growth i:last-child{background:#9cc8ff}
+.need{border-top:2px solid var(--blue)}
+footer{background:#051833}
+/* guides page */
+.card i{background:var(--blue)}
+.tip{border-inline-start:2px solid var(--blue)}
+.chk{background:var(--sky);color:var(--ink);border:1px solid var(--line);font-weight:600}
+.hero:not(.sky){background:linear-gradient(180deg,#0a3d85,var(--sea))}
+.glow{opacity:.9}
+.clouds{opacity:.75}
+:root[data-theme=dark] .glow{opacity:.22}
+:root[data-theme=dark] .clouds{opacity:.18}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .glow{opacity:.22}:root:not([data-theme=light]) .clouds{opacity:.18}}
+.wh .ph{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.svc.feat{padding-top:0;overflow:hidden}
+.svc-ph{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 18px;aspect-ratio:16/8;object-fit:cover}
+.pband{margin:0;min-height:clamp(260px,40vw,520px);background:linear-gradient(0deg,rgba(2,22,54,.6),rgba(2,22,54,0) 55%),url(img/deck.jpg) center 68%/cover;display:flex;align-items:flex-end;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+.pband figcaption{width:100%;max-width:1240px;margin-inline:auto;color:#fff;font:500 clamp(28px,3.6vw,46px)/1.1 "Frank Ruhl Libre",Georgia,serif}
+.join{background:linear-gradient(180deg,rgba(4,32,74,.80),rgba(3,24,56,.90)),url(img/calm.jpg) center 60%/cover}
+.credit{margin-top:6px;font-size:13px;color:#7f97ba}
+.hero:not(.sky){background:linear-gradient(180deg,rgba(5,38,86,.88),rgba(5,38,86,.94)),url(img/calm.jpg) center/cover}
+@media(max-width:600px){.hero.sky{min-height:auto;background-position:30% 70%}}
+/* Whole site on a light sky-blue sea and sky, text straight on the photo in the logo's blue (Nir, 2026-12-10) */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#eaf4fd;--ink:#062f6e;--soft:#1f4f86;--card:rgba(255,255,255,.28);--line:rgba(0,74,173,.28);--sky:rgba(255,255,255,.22);--warn:rgba(255,255,255,.3);--acc:#004aad;--deep:#0a3d85}
+html{background:#bfe0f7}
+body{background:transparent;color:var(--ink)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(225,242,255,.28) 50%,rgba(215,236,252,.55) 100%),url(img/seasky2.jpg) center 30%/cover}
+p,li,span,h1,h2,h3,b,figcaption,dd,dt,label,td,th{text-shadow:0 1px 10px rgba(255,255,255,.55)}
+.hero.sky{background:none;min-height:min(74svh,720px);color:var(--ink)}
+.hero.sky h1,.hero h1{color:#062f6e;text-shadow:0 2px 18px rgba(255,255,255,.6)}
+.hero.sky .lead,.hero p{color:#16457c}
+.hero.sky .btn.pri{background:#004aad;color:#fff}
+.hero.sky .btn.pri:hover{background:#0b5bd0}
+.hero.sky .btn.ghost{color:#004aad;border-color:#004aad;background:rgba(255,255,255,.25)}
+.facts,.owner,.join,section.cta,.hero,.disc,.draft,.guide,.warehouse,#how,#direct,#importer,#services,#guides,section.band,footer{background:transparent!important;backdrop-filter:none;color:var(--ink)}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts span,.owner p,.oname,.join p,.small,.cta p,footer,footer dt,.copy,.credit,.stamp{color:var(--soft)}
+.call,.join h2,.owner h2,.creds li,footer dd{color:var(--ink)}
+.call a,footer dd a{color:#004aad}
+.ph{color:#b4530a}
+.promo{background:rgba(255,255,255,.4);color:#062f6e;border:1px solid var(--line)}
+.growth i{background:rgba(0,74,173,.18)}
+.growth i:last-child{background:#004aad}
+nav,nav.top{background:rgba(255,255,255,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.links a,.back{color:#1f4f86}
+.links a:hover,.back:hover,.lang{color:#062f6e}
+.logo,.fg .logo{background:transparent;box-shadow:none;padding:0}
+.toc{background:rgba(234,244,253,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.svc,.route,.steps li,.kb a,.card,.goods,.creds li,form,.side,table{background:var(--card);border-color:var(--line);box-shadow:none;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.svc.feat,.steps li:last-child,.route.us,.side{border:1px solid rgba(0,74,173,.55)}
+#direct .route.us{background:rgba(255,255,255,.36)}
+.need{border-top:1px solid rgba(0,74,173,.5)}
+.locs span{color:#004aad;border-color:rgba(0,74,173,.5);background:rgba(255,255,255,.25)}
+.steps li::before,ol.steps li::before{background:#004aad;color:#fff}
+.eta b{color:#004aad}
+.creds li{border-inline-start:2px solid #004aad}
+.pic{background:rgba(0,74,173,.18);color:var(--soft)}
+th{background:rgba(0,74,173,.85);color:#fff;text-shadow:none}
+input,select,textarea{background:rgba(255,255,255,.85);color:#0d2542;border:1px solid var(--line)}
+form h3,form label{color:var(--ink)}
+.ok{background:rgba(255,255,255,.5)}
+.pband{border-radius:18px;margin:clamp(14px,2.4vw,32px) max(5vw,16px);max-width:1240px}
+@media(min-width:1340px){.pband{margin-inline:auto}}
+.wh .ph{border-radius:14px}
+.chk{background:rgba(255,255,255,.5);color:#062f6e}
+.src,.src a{color:var(--soft)}
+.svc{padding-top:0;overflow:hidden}
+.fl{display:inline-block;width:24px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(6,47,110,.18);vertical-align:-3px;margin-inline-end:7px;object-fit:cover}
+.locs span:has(.fl)::before{display:none}
+.flags{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:20px;font-weight:600;color:var(--ink)}
+.flags img{width:44px;height:33px;border-radius:4px;box-shadow:0 2px 10px rgba(6,47,110,.2)}
+.cities{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.city{margin:0;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 8px 24px rgba(6,47,110,.18)}
+.city img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.city figcaption{position:absolute;inset:auto 0 0 0;padding:40px 14px 14px;background:linear-gradient(0deg,rgba(3,28,66,.75),rgba(3,28,66,0));color:#fff;font:500 20px "Frank Ruhl Libre",Georgia,serif;text-shadow:0 1px 8px rgba(0,0,0,.35);display:flex;align-items:center}
+@media(max-width:900px){.cities{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.cities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* real loading photos */
+.loads-head{margin:44px 0 16px}
+.loads-head h3{font:500 26px "Frank Ruhl Libre",Georgia,serif;color:var(--ink);margin:0 0 6px}
+.loads-head p{color:var(--soft);margin:0}
+.cities.loads{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cities.loads .city figcaption{font-size:18px}
+@media(max-width:600px){.cities.loads{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* home hero (Nir, 10 Dec): dramatic ship at sea, dark navy overlay, centered logo */
+
+header.hero.home{position:relative;min-height:min(88svh,860px);display:grid;place-items:center;text-align:center;padding:clamp(48px,8vw,110px) 22px;color:#fff!important;background:linear-gradient(180deg,rgba(3,22,56,.78),rgba(4,34,84,.62) 55%,rgba(3,22,56,.86)),url(img/hero-sea.jpg) center/cover!important}
+.hero.home .hwrap{max-width:900px}
+.hero.home .hlogo{width:clamp(200px,26vw,320px);height:auto;margin:0 auto 26px;display:block;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
+.hero.home .hname{margin:0;font:600 clamp(34px,5.6vw,72px)/1.05 "Frank Ruhl Libre",Georgia,serif;letter-spacing:.06em;color:#fff!important;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.hero.home .htag{margin:16px 0 0;font:400 clamp(18px,2.2vw,26px)/1.4 Assistant,sans-serif;letter-spacing:.04em;color:#dbe9fb!important;text-shadow:none}
+.hero.home .hsub{margin:6px 0 0;font-size:clamp(16px,1.8vw,20px);color:#bcd6f5!important;text-shadow:none}
+.hero.home .hbtn{margin-top:34px;display:inline-block;padding:15px 38px;border-radius:999px;background:#fff;color:#062f6e;font-weight:700;letter-spacing:.08em;border:0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hero.home .hbtn:hover{background:#e3effd}
+.pillars{background:#062f6e!important;color:#fff}
+.pillars .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.pillars .wrap>div{display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 12px;text-align:center;border-inline-start:1px solid rgba(255,255,255,.14)}
+.pillars .wrap>div:first-child{border-inline-start:0}
+.pillars svg{width:30px;height:30px;fill:none;stroke:#9cc6f7;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pillars b{font-weight:600;font-size:16px;color:#fff}
+@media(max-width:800px){.pillars .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pillars .wrap>div{border:0}}
+.intro h1{font-size:clamp(30px,4vw,48px)}
+.intro .btn.ghost{color:#004aad!important;border-color:#004aad!important;background:rgba(255,255,255,.3)!important}
+.intro{padding-top:clamp(40px,5vw,70px)}
+/* corporate deep-blue look (Nir, 10 Dec: inspired by large shipping lines): solid white / mist / deep navy bands, big photos */
+:root,:root[data-theme=light],:root[data-theme=dark]{--bg:#fff;--ink:#0a2350;--soft:#4a5f80;--card:#fff;--line:#dbe3ee;--acc:#004aad;--navy:#062f6e;--navy2:#041f4a;--mist:#f2f6fb}
+html{background:#fff}
+body{background:#fff}
+body::before{display:none}
+p,li,span,h1,h2,h3,b,figcaption,dd,dt,label,td,th{text-shadow:none}
+.hero.home .hname{text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.city figcaption{text-shadow:0 1px 8px rgba(0,0,0,.35)}
+nav,nav.top{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(6,47,110,.06)}
+.draft{background:var(--navy2)!important;color:#c7dcf5!important;border:0}
+.links a{color:#33486b;font-weight:600}
+.links a:hover,.lang{color:var(--acc)}
+.toc{background:rgba(255,255,255,.95)}
+#intro,#services,#warehouse,#owner,#guides{background:#fff!important}
+.facts,#how,#cities,#importer{background:var(--mist)!important}
+.facts{border:0}
+h1,h2,.sec-head h2{color:var(--navy)}
+.sec-head p,.intro .lead{color:var(--soft)}
+.intro h1{color:var(--navy);text-shadow:none}
+.intro .lead,.hero p:not(.hname):not(.htag):not(.hsub){color:var(--soft)}
+.svc,.route,.steps li,.kb a,.card,.goods,.creds li,.side,table{background:#fff;border:1px solid var(--line);box-shadow:0 6px 24px rgba(6,47,110,.07);backdrop-filter:none;-webkit-backdrop-filter:none}
+.svc.feat,.steps li:last-child,.side{border-color:var(--acc)}
+.svc:hover,.kb a:hover{box-shadow:0 12px 34px rgba(6,47,110,.13)}
+.steps li::before,ol.steps li::before,.btn.pri{background:var(--acc);color:#fff}
+.locs span{background:#fff;border-color:var(--line);color:var(--navy)}
+.promo{background:var(--mist);border-color:var(--line)}
+/* full-bleed photo band */
+.pband{border-radius:0;margin:0;max-width:none;min-height:clamp(300px,42vw,520px)}
+@media(min-width:1340px){.pband{margin-inline:0}}
+/* deep navy bands */
+#direct,#join,footer{background:var(--navy)!important;--ink:#fff;--soft:#c7dcf5;--line:rgba(255,255,255,.18)}
+footer{background:var(--navy2)!important}
+#direct :is(h2,h3,b,p,span,li,dt,dd),#join>.wrap>:not(form) :is(h2,h3,b,p,span,li),#join>.wrap>:is(h2,p),footer :is(h2,h3,b,p,span,li,dt,dd,a){color:#fff}
+#direct .sec-head p,#join p,footer :is(dt,.copy,.credit,p){color:#c7dcf5!important}
+#direct .route{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);box-shadow:none}
+#direct .route.us{background:rgba(255,255,255,.12);border-color:#9cc6f7}
+#join .promo{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}
+#join .call,#join .call a,footer dd a{color:#fff}
+#join .growth i{background:rgba(255,255,255,.25)}#join .growth i:last-child{background:#9cc6f7}
+#join form{background:#fff;border:0;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+#join form :is(h3,label,p,span,b){color:var(--navy)!important}
+footer .ph,#join .ph{color:#ffc78a}
+footer .logo,footer .logo img{background:transparent!important;box-shadow:none!important}
+footer .logo img{width:200px;height:auto}
+/* luxury hero photo (Nir, 14 Dec: more international and luxurious) */
+header.hero.home{background:linear-gradient(180deg,rgba(3,22,56,.62) 0%,rgba(4,30,74,.30) 45%,rgba(3,18,46,.88) 100%),url(img/hero-lux.jpg) center 62%/cover!important}
+/* city cards redesign (Nir, 14 Dec): name and flag below the photo, fully visible */
+.cities:not(.loads){gap:18px}
+.cities:not(.loads) .city{aspect-ratio:auto;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);box-shadow:0 8px 26px rgba(6,47,110,.09);transition:transform .25s,box-shadow .25s}
+.cities:not(.loads) .city:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(6,47,110,.16)}
+.cities:not(.loads) .city>img{position:static;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.cities:not(.loads) .city figcaption{position:static;background:#fff;color:var(--navy);text-shadow:none;padding:14px 12px 16px;justify-content:center;gap:10px;font:600 20px "Frank Ruhl Libre",Georgia,serif;border-top:3px solid var(--acc)}
+.cities:not(.loads) .city figcaption .fl{width:34px;height:25px;margin:0;border-radius:4px;box-shadow:0 0 0 1px rgba(6,47,110,.2),0 2px 6px rgba(6,47,110,.15);flex:none}
+.cities:not(.loads) .city figcaption img.fl{position:static;inset:auto;display:inline-block}
+/* about the company (replaces owner section, Nir 14 Dec) */
+.about{background:#fff!important}
+.about .og{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.about .about-ph{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 14px 40px rgba(6,47,110,.16)}
+.about h2{color:var(--navy)}
+.about p{color:var(--soft)!important;max-width:44em;margin-top:14px}
+.about .creds li{color:var(--ink)}
+@media(max-width:800px){.about .og{grid-template-columns:1fr}.about .about-ph{aspect-ratio:16/9}}
+.about .eyebrow{margin:0 0 8px;color:var(--acc)!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px}
+/* WhatsApp (Nir, 15 Dec): Israel + USA +1 */
+.wa-row{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 10px}
+.wa{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;background:#25d366;color:#fff!important;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.wa span{color:#fff!important}
+.wa:hover{background:#1ebe5a}
+.wa svg{width:22px;height:22px}
+.wa-fab{position:fixed;inset-inline-start:18px;bottom:18px;z-index:50;display:flex;flex-direction:column;gap:10px}
+.wa-fab a{display:flex;align-items:center;gap:6px;padding:10px 14px 10px 12px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.wa-fab a:hover{background:#1ebe5a}
+.wa-fab svg{width:24px;height:24px}
+.wa-fab b{font-size:14px;color:#fff;direction:ltr}
+.wa-fab b{unicode-bidi:isolate}
+/* transit times per origin (ZIM ZCA, checked 15 Dec 2026) */
+.etas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.etas>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:14px;padding:18px 20px;box-shadow:0 6px 24px rgba(6,47,110,.07);display:flex;flex-direction:column;gap:4px}
+.etas span{font-weight:700;color:var(--navy)}
+.etas b{font:600 40px/1.1 "Frank Ruhl Libre",Georgia,serif;color:var(--acc);direction:ltr;unicode-bidi:isolate;text-align:start}
+.etas small{color:var(--soft);font-size:14px}
+.eta-note{margin-top:10px;font-size:13px;color:var(--soft)}
+@media(max-width:760px){.etas{grid-template-columns:1fr}}
+.langs{display:inline-flex;align-items:center;gap:4px}.langs .lang{padding:6px 8px;border-radius:8px;font-weight:700}.langs .lang:hover{background:var(--mist)}
+nav .wrap{gap:14px;flex-wrap:nowrap}.links{gap:4px 16px;font-size:15px;flex-wrap:nowrap;white-space:nowrap}.langs .lang{padding:4px 5px;font-size:14px}nav .logo img{max-height:52px;width:auto}nav .btn{white-space:nowrap;padding:0 14px;font-size:15px}
+@media(max-width:1100px){.links a:nth-child(n+6){display:none}}
+@media(max-width:900px){.links{display:none}nav .langs{margin-inline-start:auto}}
+/* safety in wartime note (Nir, 15 Dec) */
+.safe{margin-top:22px;padding:20px 24px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(156,198,247,.5);border-inline-start:4px solid #9cc6f7}
+.safe h3{margin:0 0 6px;color:#fff;font-size:20px}
+.safe p{margin:0;color:#dbe9fb!important}
+/* route comparison with photos (Nir, 15 Dec) */
+#direct .route{padding:0;overflow:hidden;display:flex;flex-direction:column}
+#direct .route>h3,#direct .route>p,#direct .route>ul{margin-inline:24px}
+#direct .route>h3{margin-top:20px}
+#direct .route>ul{margin-bottom:22px}
+.rph{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden}
+.rph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.route:hover .rph img{transform:scale(1.04)}
+.rph figcaption{position:absolute;inset-block-start:14px;inset-inline-start:14px;padding:6px 14px;border-radius:999px;font-weight:700;font-size:14px;background:rgba(3,22,56,.72);color:#fff;backdrop-filter:blur(4px)}
+.route.us .rph figcaption{background:#004aad}
+.route:not(.us) .rph img{filter:saturate(.85) brightness(.9)}
+.rpts{list-style:none;padding:0;display:grid;gap:8px;margin-top:14px}
+.rpts li{display:flex;align-items:center;gap:10px;color:#fff;font-weight:600}
+.rpts li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:center/12px no-repeat}
+.rpts.no li::before{background-color:rgba(255,255,255,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 3l6 6M9 3l-6 6' stroke='%23ffb4a8' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.rpts.yes li::before{background-color:#9cc6f7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5l2.5 2.5 4.5-5' fill='none' stroke='%23062f6e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+/* launch-price offer (Nir, 15 Dec) */
+#join .promo{background:linear-gradient(90deg,#c9a24a,#e8cf86)!important;color:#1d1503!important;border:0!important;letter-spacing:.06em;font-weight:800;padding:7px 18px;box-shadow:0 6px 18px rgba(201,162,74,.35)}
+#join h2{font-size:clamp(32px,4.4vw,52px)}
+.perks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.perks li{display:flex;align-items:flex-start;gap:12px;color:#fff!important;font-weight:600;font-size:17px}
+.perks li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:#e8cf86 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5l2.5 2.5 4.5-5' fill='none' stroke='%231d1503' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+.btn.launch{display:inline-flex;align-items:center;margin-top:26px;padding:14px 30px;border-radius:999px;background:#fff;color:#062f6e!important;font-weight:800;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.btn.launch:hover{background:#e3effd}
+#join .btn.launch{background:linear-gradient(90deg,#c9a24a,#e8cf86)!important;color:#1d1503!important;border:0}#join .btn.launch:hover{filter:brightness(1.06)}
+/* roots line under intro lead */
+.intro .roots{margin:-.4rem 0 1.1rem;font-weight:600;color:#004aad;letter-spacing:.01em}
+/* whole-site wallpaper: the home hero sunset photo, fixed behind every page (Nir, 14 Dec) */
+html{background:#062f6e}
+body{background:transparent!important}
+body::before{display:block!important;content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,47,110,.25),rgba(4,31,74,.45)),url(img/hero-lux.jpg) center 62%/cover!important}
+footer{background:rgba(4,31,74,.9)!important}
+.pband{background-color:transparent}
+/* destination ETA groups (zh/ar) */
+.eta-h{margin:30px 0 0;color:var(--navy);font-size:20px}
+.eta-h+.etas{margin-top:12px}
+.etas.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:980px){.etas.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.etas.four{grid-template-columns:1fr}}
+.eta-note{color:var(--navy)!important;font-weight:600}
+/* tabbed views: home stays clean, each nav tab shows its own page (Nir, 15 Dec) */
+[data-off]{display:none!important}
+body.sub main,body.sub .band:first-of-type{scroll-margin-top:0}
+.links a.on{color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
+.sec-head p,.about p,.intro .lead{color:#1c355e!important}
+#join form :is(input,textarea,select){border:1px solid #c9d5e6!important;background:#f7faff!important;color:#0a2350!important}
+/* pillars as glass cards floating over the sunset wallpaper (Nir, 15 Dec) */
+.pillars{background:transparent!important;position:relative;z-index:2;margin-top:-64px;padding:0 0 34px}
+.pillars .wrap{gap:14px;padding-inline:max(5vw,16px)}
+.pillars .wrap>div{border:1px solid rgba(255,255,255,.38)!important;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(12,36,84,.30));backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 14px 34px rgba(4,20,54,.28),inset 0 1px 0 rgba(255,255,255,.35);padding:24px 12px;transition:transform .25s,background .25s}
+.pillars .wrap>div:hover{transform:translateY(-3px);background:linear-gradient(160deg,rgba(255,255,255,.30),rgba(12,36,84,.30))}
+.pillars svg{stroke:#f6dcae}
+.pillars b{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+@media(max-width:800px){.pillars{margin-top:-40px}.pillars .wrap{gap:10px}}
+/* ===== SEA + SUNSET EVERYWHERE (Nir, 15 Dec): no white panels; all sections sit on the wallpaper, glass cards, light text ===== */
+body::before{background:linear-gradient(180deg,rgba(4,16,42,.66),rgba(4,16,42,.80)),url(img/hero-lux.jpg) center 62%/cover!important}
+section,section.band,.band,.facts,#intro,#services,#how,#direct,#warehouse,#cities,#about,#importer,#guides,#join,#owner,footer,.toc{background:transparent!important}
+footer{background:rgba(3,12,32,.45)!important;border-top:1px solid rgba(255,255,255,.14)}
+:is(section,footer,header.band) :is(h1,h2,h3,h4,b,strong,dt){color:#fff!important}
+:is(section,footer,header.band) :is(p,li,small,dd,label,td,th,figcaption){color:#dbe6f5!important}
+:is(section,footer,header.band) span:not(.tick):not(.btn){color:#dbe6f5}
+.sec-head p,.about p,.intro .lead{color:#dbe6f5!important}
+.intro .roots,.about .eyebrow,.goods h3,.eyebrow{color:#f6dcae!important}
+:is(section,footer) a:not(.btn):not(.wa):not(.lang){color:#f6dcae}
+/* glass cards */
+.svc,.steps li,.etas>div,.kb a,.route,.creds li,.side,table,.card,.need,form,.promo,.safe,.gtable,.facts .wrap>div{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(8,26,64,.38))!important;border:1px solid rgba(255,255,255,.26)!important;box-shadow:0 14px 34px rgba(2,10,30,.30),inset 0 1px 0 rgba(255,255,255,.22)!important;backdrop-filter:blur(12px) saturate(1.15);-webkit-backdrop-filter:blur(12px) saturate(1.15);border-radius:18px}
+.facts .wrap>div{border-radius:16px;padding:18px 16px}
+.facts .wrap{gap:12px}
+.svc:hover,.kb a:hover{background:linear-gradient(160deg,rgba(255,255,255,.20),rgba(8,26,64,.38))!important}
+.svc.feat,.steps li:last-child{border-color:rgba(246,220,174,.6)!important}
+.need{padding:20px 22px}
+/* services: the goods line without a box */
+.goods{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;margin:0 0 30px}
+.goods h3{font-size:22px;letter-spacing:.01em}
+.goods p{margin:6px 0 14px}
+.locs span{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.locs span::before{background:#f6dcae!important}
+/* numbers and accents in warm gold */
+.etas b{color:#f6dcae!important}
+.steps li::before,ol.steps li::before{background:linear-gradient(135deg,#f6dcae,#d9b06a)!important;color:#0a2350!important}
+.eta-note{color:#dbe6f5!important;font-weight:500}
+.btn.ghost{color:#fff!important;border-color:rgba(255,255,255,.7)!important;background:rgba(255,255,255,.06)}
+/* cities: glass caption bar */
+.cities:not(.loads) .city figcaption{background:rgba(6,22,56,.72)!important;color:#fff!important;backdrop-filter:blur(8px)}
+.cities:not(.loads) .city figcaption *{color:#fff!important}
+/* form: glass, light fields */
+#join form{padding:26px}
+#join form :is(h3,label){color:#fff!important}
+#join form :is(input,textarea,select){background:rgba(255,255,255,.92)!important;border:1px solid rgba(255,255,255,.5)!important;color:#0a2350!important}
+.rpts li{color:#dbe6f5!important}
+/* product categories with photos, under the service cards (Nir, 15 Dec) */
+#services .goods{margin:44px 0 0!important}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}
+.cat{position:relative;margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.26);box-shadow:0 14px 34px rgba(2,10,30,.30)}
+.cat img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.cat:hover img{transform:scale(1.05)}
+.cat figcaption{position:absolute;inset:auto 0 0 0;padding:28px 14px 14px;background:linear-gradient(180deg,transparent,rgba(4,16,42,.85));color:#fff!important;font-weight:700;font-size:17px;text-align:center}
+@media(max-width:900px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* city cards: name and flag inside the photo, no grey bar (Nir, 15 Dec) */
+.cities:not(.loads) .city{aspect-ratio:4/5!important;display:block!important;background:none!important;border:1px solid rgba(255,255,255,.26)!important;border-radius:18px;box-shadow:0 14px 34px rgba(2,10,30,.32)!important}
+.cities:not(.loads) .city>img{position:absolute!important;inset:0;width:100%;height:100%!important;aspect-ratio:auto!important;transition:transform .6s}
+.cities:not(.loads) .city:hover>img{transform:scale(1.05)}
+.cities:not(.loads) .city figcaption{position:absolute!important;inset:auto 0 0 0;display:flex;align-items:center;justify-content:center;gap:10px;padding:60px 14px 18px!important;background:linear-gradient(180deg,rgba(4,16,42,0),rgba(4,16,42,.82))!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;font:600 21px "Frank Ruhl Libre",Georgia,serif!important;letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.45)!important}
+.cities:not(.loads) .city figcaption .fl{width:28px!important;height:28px!important;border-radius:50%!important;object-fit:cover;box-shadow:0 0 0 2px rgba(255,255,255,.9),0 4px 12px rgba(0,0,0,.4)!important}
+/* Form consent + legal links (accessibility and privacy, 15 Dec) */
+#lead .fnote{grid-column:1/-1;font-size:13.5px;line-height:1.5;color:#dbe6f5!important;margin:0}
+#lead label.consent{display:flex!important;grid-column:1/-1;align-items:flex-start;gap:10px;font-weight:400;font-size:14.5px;line-height:1.5;cursor:pointer}
+#lead label.consent span{color:#e8eef8!important}
+#lead label.consent a{color:#f6dcae}
+#lead label.consent input{width:20px!important;height:20px!important;min-height:0!important;flex:none;margin:2px 0 0;padding:0!important;accent-color:#c9a24a}
+#lead label.consent input[aria-invalid=true]{outline:3px solid #ff8a80;outline-offset:2px}
+#lead .ferr{grid-column:1/-1;margin:0;padding:10px 14px;border-radius:10px;background:rgba(255,90,80,.18);border:1px solid #ff8a80;color:#fff!important;font-weight:600}
+#lead [aria-invalid=true]:not([type=checkbox]){border:2px solid #ff8a80!important}
+.legal-links{margin:6px 0 0;font-size:14px;color:#dbe6f5}
+.legal-links a{color:#f6dcae;text-decoration:underline}
+#lead label>span.lb,#lead label>span.lb *{color:#fff!important}
+/* ===== NO BOXES (Nir, 15 Dec): service pillars are link-buttons on the wallpaper; cards lose their boxes and sit on the background ===== */
+.pillars{margin-top:-20px!important;padding:0 0 30px!important}
+.pillars .wrap{gap:0!important}
+.pillars .wrap>a{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 10px 16px;text-align:center;text-decoration:none;background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;position:relative;transition:transform .25s}
+.pillars .wrap>a+a::before{content:"";position:absolute;inset-inline-start:0;top:22%;bottom:22%;width:1px;background:linear-gradient(180deg,transparent,rgba(246,220,174,.55),transparent)}
+.pillars .wrap>a b{color:#fff!important;font-size:17px;font-weight:600;text-shadow:0 2px 14px rgba(0,0,0,.6);padding-bottom:6px;background:linear-gradient(#f6dcae,#f6dcae) center bottom/0 2px no-repeat;transition:background-size .3s}
+.pillars .wrap>a:hover,.pillars .wrap>a:focus-visible{transform:translateY(-3px)}
+.pillars .wrap>a:hover b,.pillars .wrap>a:focus-visible b{background-size:100% 2px}
+.pillars svg{width:34px!important;height:34px!important;stroke:#f6dcae!important;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+@media(max-width:800px){.pillars .wrap{grid-template-columns:repeat(2,minmax(0,1fr))!important}.pillars .wrap>a::before{display:none}}
+/* cards without boxes */
+.svc,.steps li,.etas>div,.kb a,.route,.creds li,.side,table,.card,.need,form,.promo,.safe,.gtable,.facts .wrap>div{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-radius:0!important}
+.svc,.steps li,.etas>div,.kb a,.route,.creds li,.need,.facts .wrap>div{border-top:1px solid rgba(246,220,174,.35)!important;padding-inline:4px!important}
+.svc:hover,.kb a:hover{background:none!important}
+.svc img,.svc .ph{border-radius:14px}
+.safe,.side,.promo{border-inline-start:2px solid rgba(246,220,174,.6)!important;padding-inline-start:20px!important}
+:is(section,footer) :is(h2,h3,p,li,b,dd,dt){text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.locs span{background:none!important;border:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding-inline:0 14px!important}
+.gtable th{background:none!important;border-bottom:1px solid rgba(246,220,174,.5)!important;color:#f6dcae!important}
+.gtable tr:nth-child(even) td{background:none!important}
+/* form fields blend: transparent with a gold underline */
+#join form{padding:0!important}
+#join form :is(input,textarea,select),#lead :is(input,textarea,select):not([type=checkbox]){background:rgba(255,255,255,.07)!important;border:0!important;border-bottom:1px solid rgba(246,220,174,.6)!important;border-radius:6px 6px 0 0!important;color:#fff!important}
+#lead ::placeholder{color:rgba(219,230,245,.6)}
+#lead :is(input,textarea):focus{background:rgba(255,255,255,.12)!important;border-bottom-color:#f6dcae!important}
+#lead .ferr{background:none!important;border:0!important;border-inline-start:3px solid #ff8a80!important;border-radius:0!important}
+.facts .wrap{padding-inline:max(5vw,16px)!important;gap:28px!important}
+/* ===== EVERYTHING PART OF THE BACKGROUND (Nir, 15 Dec): no frames anywhere ===== */
+nav,nav.top,nav.homenav{background:linear-gradient(180deg,rgba(4,16,42,.55),rgba(4,16,42,0))!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+body>nav,nav.top,nav.homenav{position:relative!important;top:auto!important}
+nav .logo{background:none!important;padding:0!important}
+nav .links a,nav .langs .lang{color:#e8eef8!important;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+nav .links a:hover,nav .links a.on{color:#f6dcae!important}
+nav .links a.on{border-color:#f6dcae!important;box-shadow:inset 0 -2px 0 #f6dcae}
+.draft{background:none!important;color:#c7dcf5!important;border:0!important;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+footer{background:none!important;border-top:1px solid rgba(246,220,174,.3)!important}
+/* photos melt into the background: no frame, no shadow, feathered edges */
+.svc img,.svc .ph,.cat,.cities:not(.loads) .city,.cities.loads figure,.cities.loads img,.warehouse .ph,figure.pband,.pband img,.about img,.ph{border:0!important;box-shadow:none!important;border-radius:0!important}
+.svc img,.cat,.cities .city,.warehouse img,.pband img,.about img,.loads img{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.cat figcaption,.cities:not(.loads) .city figcaption{background:linear-gradient(180deg,transparent,rgba(4,16,42,.55))!important;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+/* guides and legal pages: no panel, no header picture */
+body>.gwrap.gbody,body>main.gwrap{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.ghead{background:none!important}
+.gnav a{background:none!important;border:0!important;border-bottom:1px solid rgba(246,220,174,.45)!important;border-radius:0!important;padding-inline:4px!important;color:#f6dcae!important}
+.tip,.warn{background:none!important;border-radius:0!important}
+body .gnav a{background:none!important;border:0!important;border-bottom:1px solid rgba(246,220,174,.45)!important;border-radius:0!important;color:#f6dcae!important}
+body .gnav{position:static!important;background:none!important}
+/* top bar fully part of the background (Nir, 15 Dec) */
+nav,nav.top,nav.homenav{background:none!important;z-index:30!important}
+.draft{position:relative;z-index:31}
+body:not(.sub) .hero.home{margin-top:-140px!important;padding-top:140px!important}
+.route img,.route .ph{border-radius:0!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(180deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+/* trial (Nir, 15 Dec): one logo on home, at the side in the top bar */
+.hero.home .hlogo{display:none!important}
+body:not(.sub) nav.homenav .logo img{height:84px!important;max-height:84px!important}
+/* contact moved to the top bar (Nir, 15 Dec) */
+nav .links a.navcta{color:#fff!important;border:1px solid rgba(246,220,174,.85);border-radius:999px;padding:7px 18px!important;margin-inline-start:6px;box-shadow:none!important}
+nav .links a.navcta:hover,nav .links a.navcta.on{background:#f6dcae;color:#0a2350!important;text-shadow:none}
+.hero.home .hbtn{display:none!important}
+@media(max-width:900px){.hero.home .hbtn{display:inline-flex!important}}
+/* one continuous picture (Nir, 15 Dec): the hero has no picture of its own, the fixed wallpaper runs through; pillar icons in soft sunset peach */
+.hero.home{background:linear-gradient(180deg,rgba(4,16,42,.10),rgba(4,16,42,0))!important}
+.hero.home::before,.hero.home::after{display:none!important}
+.pillars svg{stroke:#f4c7a1!important;filter:drop-shadow(0 0 10px rgba(244,170,120,.35)) drop-shadow(0 2px 6px rgba(0,0,0,.45))!important}
+.pillars .wrap>a+a::before{background:linear-gradient(180deg,transparent,rgba(244,199,161,.35),transparent)!important}
+.pillars .wrap>a b{background-image:linear-gradient(#f4c7a1,#f4c7a1)!important}
+.facts .wrap>div{border-top-color:rgba(244,199,161,.22)!important}
+.intro .btn.ghost{color:#fff!important;border:1px solid rgba(244,199,161,.85)!important;background:none!important}
+.intro .btn.ghost:hover{background:#f4c7a1!important;color:#0a2350!important}
+/* home: no flags and no "how it works" button (Nir, 15 Dec) */
+.intro .cta,.intro .flags,.facts img{display:none!important}
+/* one big picture: the hero had its own photo (header.hero.home); removed so the fixed wallpaper is the only picture */
+header.hero.home{background:none!important}
+body::before{background:linear-gradient(180deg,rgba(4,16,42,.42) 0%,rgba(4,16,42,.55) 45%,rgba(4,16,42,.78) 100%),url(img/hero-lux.jpg) center 62%/cover!important}
+/* home: facts row removed (Nir, 15 Dec) */
+section.facts{display:none!important}
+/* #join: only the form, centered (Nir, 15 Dec) */
+#join .jg>div:first-child{display:none!important}
+#join .jg{display:block!important;max-width:680px;margin-inline:auto}
+#lead h3{font:600 clamp(26px,3vw,34px)/1.2 "Frank Ruhl Libre",Georgia,serif!important;text-align:center;margin-bottom:8px}
+/* home: intro text removed from view (Nir, 15 Dec); kept for screen readers so the page still has its h1 */
+#intro{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+/* home: compact quote form (Nir, 15 Dec) */
+#join.band{padding-block:clamp(24px,3.5vw,48px)!important}
+#join .jg{max-width:560px!important}
+#lead{gap:8px 12px!important}
+#lead h3{font-size:clamp(22px,2.4vw,28px)!important;margin-bottom:2px}
+#lead label{font-size:14px!important;gap:4px!important}
+#lead :is(input,textarea):not([type=checkbox]){padding:8px 12px!important;min-height:0!important}
+#lead textarea{min-height:56px!important}
+#lead .fnote{font-size:12.5px!important}
+#lead label.consent{font-size:13.5px!important}
+#lead .btn{min-height:42px!important}
+.cities:not(.loads) .city{-webkit-mask-image:none!important;mask-image:none!important;border-radius:16px!important;overflow:hidden;background:none!important;box-shadow:none!important;border:0!important}
+.cities:not(.loads) .city::before,.cities:not(.loads) .city::after{display:none!important}
+body:not(.sub) #cities{margin-top:clamp(280px,50vh,520px)!important}
+body:not(.sub) #join{margin-top:clamp(280px,50vh,520px)!important}
+#cities .sec-head p{display:none!important}
+/* contact tab: the details that were in the footer (Nir, 15 Dec) */
+#contact .sec-head{text-align:center;justify-content:center}
+#contact dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px 32px;max-width:760px;margin:26px auto 0;font-size:18px}
+#contact dt{color:#f4c7a1!important;font-weight:600}
+#contact dd{margin:0;color:#fff!important}
+#contact dd a{color:#fff!important;text-decoration:none;border-bottom:1px solid rgba(244,199,161,.5)}
+#contact .ctag{text-align:center;max-width:36em;margin:34px auto 0;color:#dbe6f5!important}
+@media(max-width:600px){#contact dl{grid-template-columns:minmax(0,1fr);gap:4px}#contact dd{margin-bottom:12px}}
+footer .copy,footer .legal-links,footer .credit{text-align:center}
+/* narrow screens: the top-bar links stay visible as a scrollable row, contact first (Nir, 15 Dec) */
+@media(max-width:900px){
+  nav .wrap{flex-wrap:wrap!important;row-gap:6px}
+  nav .links{display:flex!important;order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;gap:4px 18px!important;font-size:14.5px!important;padding-bottom:4px;scrollbar-width:none;margin-inline-start:0!important}
+  nav .links::-webkit-scrollbar{display:none}
+  nav .links a.navcta{order:-1;margin-inline-start:0!important}
+  body:not(.sub) nav.homenav .logo img{height:56px!important}
+  body:not(.sub) .hero.home{margin-top:-170px!important;padding-top:170px!important}
+}
+footer{margin-top:clamp(180px,35vh,360px)!important}
+
+/* contact pill sits beside the language switcher, always visible (Nir, 15 Dec) */
+nav a.navcta{display:inline-flex;align-items:center;color:#fff!important;border:1px solid rgba(246,220,174,.85);border-radius:999px;padding:7px 18px;white-space:nowrap;text-decoration:none;font-weight:600;font-size:15px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+nav a.navcta:hover,nav a.navcta.on{background:#f6dcae;color:#0a2350!important;text-shadow:none}
+@media(max-width:900px){nav a.navcta{order:1;margin-inline-start:auto;padding:5px 14px;font-size:14px}nav .langs{order:2;margin-inline-start:0!important}}
+@media(max-width:900px){.hero.home .hbtn{display:none!important}}

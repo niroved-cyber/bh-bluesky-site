@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מרכז הידע | BH Blue Sky Shipping</title>
+<!-- seo -->
+<meta name="description" content="מדריכים ליבואנים: יבוא רכב לישראל, מסים ומכס, רכבי אספנות, היתרי יבוא, מכולה משותפת וחישוב CBM, ויצוא מארה״ב וקנדה.">
+<link rel="canonical" href="https://bh-bluesky.com/guides.html">
+<link rel="alternate" hreflang="he" href="https://bh-bluesky.com/guides.html">
+<link rel="alternate" hreflang="zh" href="https://bh-bluesky.com/guides-zh.html">
+<link rel="alternate" hreflang="ar" href="https://bh-bluesky.com/guides-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://bh-bluesky.com/guides.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BH Blue Sky Shipping">
+<meta property="og:title" content="מרכז הידע | BH Blue Sky Shipping">
+<meta property="og:description" content="מדריכים ליבואנים: יבוא רכב לישראל, מסים ומכס, רכבי אספנות, היתרי יבוא, מכולה משותפת וחישוב CBM, ויצוא מארה״ב וקנדה.">
+<meta property="og:url" content="https://bh-bluesky.com/guides.html">
+<meta property="og:image" content="https://bh-bluesky.com/img/hero-lux.jpg">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /seo -->
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* VOICE the expert adviser: calm, exact, practical; every claim with its source and date
+   IDEA a ship's routing chart: one origin, four direct lanes, each guide a lane
+   PICTURE header chart of routes from USA and Canada to Israel, Europe and China
+   COLOUR brand blue #004AAD dominant, sky white-blue support, container orange #ff6a2b accent; night = deep sea
+   TYPE Rubik 700/800 display + Assistant text (both full Hebrew)
+   LAYOUT blue header band, sticky chapter links, long reading column with fact tables and source boxes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#061a38);--ink:light-dark(#0b1b33,#e8f0fc);--soft:light-dark(#4a5a72,#a9bbd6);--blue:#004aad;--deep:light-dark(#00357d,#03214d);--sky:light-dark(#e9f2ff,#0b2a57);--line:light-dark(#d4e2f6,#1d3f70);--acc:#ff6a2b;--card:light-dark(#ffffff,#0a2550);--warn:light-dark(#fff1e9,#3a1e10)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Assistant,Arial,sans-serif;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;margin-bottom:12px}
+h3{font-size:21px;font-weight:700;margin:28px 0 8px}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+nav.top{position:sticky;top:0;z-index:6;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:block;background:#fff;border-radius:8px;padding:4px 8px;line-height:0}
+.logo img{height:42px;width:auto}
+.back{margin-inline-start:auto;font-weight:700;text-decoration:none;color:var(--soft);padding:10px 0}
+.back:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:700 16px Assistant,Arial,sans-serif;text-decoration:none;background:var(--acc);color:#1a0a00}
+.btn:hover{background:#ff8450}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{background:linear-gradient(180deg,var(--deep),var(--blue));color:#fff}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 48px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:16px}
+.hero p{color:#dce9ff;font-size:clamp(17px,1.7vw,20px);max-width:34em}
+.stamp{display:inline-block;background:#ffffff1f;border-radius:999px;padding:4px 14px;font-size:15px;margin-top:6px}
+.chart{width:100%;height:auto;display:block}
+.toc{position:sticky;top:63px;z-index:5;background:var(--sky);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:thin}
+.toc a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;color:var(--ink);background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.toc a:hover{border-color:var(--blue)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.card:hover{border-color:var(--blue)}
+.card b{display:block;font:700 18px Rubik,Arial,sans-serif;margin-bottom:4px}
+.card span{color:var(--soft);font-size:15px}
+.card i{display:block;width:34px;height:4px;border-radius:2px;background:var(--acc);margin-bottom:12px}
+.guide{border-top:1px solid var(--line)}
+.guide:nth-of-type(even){background:var(--sky)}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 48px;align-items:start}
+.lead{font-size:19px;color:var(--soft);max-width:44em;margin-bottom:20px}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px}
+ol.steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 17px Rubik,Arial,sans-serif}
+ul.dots{padding-inline-start:20px;margin:0 0 12px}
+ul.dots li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;background:var(--card);border-radius:12px;overflow:hidden;font-size:16px}
+th,td{text-align:start;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--blue);color:#fff;font-weight:700}
+.side{border:2px solid var(--blue);border-radius:16px;padding:20px;background:var(--card)}
+.side h3{margin-top:0}
+.tip{border-inline-start:4px solid var(--acc);background:var(--warn);border-radius:10px;padding:14px 16px;margin:16px 0}
+.chk{display:inline-block;font-size:13px;font-weight:700;background:var(--acc);color:#1a0a00;border-radius:6px;padding:0 7px;margin-inline-start:4px;vertical-align:middle;white-space:nowrap}
+.src{margin-top:22px;font-size:14px;color:var(--soft);border-top:1px dashed var(--line);padding-top:12px}
+.src a{color:var(--soft)}
+.src b{color:var(--ink)}
+.disc{background:var(--warn);border-bottom:1px solid var(--line);font-size:15px;padding:10px max(5vw,16px);text-align:center}
+.cta{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff;text-align:center}
+.cta p{color:#dce9ff;max-width:40em;margin:12px auto 22px}
+footer{background:#021430;color:#c9d8f0;padding:28px max(5vw,16px);font-size:14px}
+@media(max-width:900px){.hg,.cols{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.toc{position:static}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;white-space:normal}.logo img{height:36px}}
+@media(prefers-reduced-motion:no-preference){.lane{stroke-dashoffset:0;animation:sail 30s linear infinite}@keyframes sail{to{stroke-dashoffset:-260}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+<nav class="top" aria-label="ניווט"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="BH Blue Sky Shipping, לעמוד הבית"><img src="logo-white.png" alt="BH Blue Sky Shipping Inc."></a>
+  <a class="back" href="index.html">חזרה לאתר</a>
+  <a class="btn" href="index.html#join">שאלה למומחה</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap hg">
+  <div>
+    <h1>מרכז הידע של BH Blue Sky Shipping</h1>
+    <p>כל מה שצריך לדעת לפני שמשלחים: רכב לישראל, מיסוי ומכס, מה מותר ומה דורש אישור, ייצוא מארה"ב וקנדה, ושילוח לאירופה ולסין. כתבנו את המדריכים מתוך הניסיון היומיומי שלנו, ובדקנו כל נתון מול המקור הרשמי.</p>
+    <span class="stamp">עודכן לאחרונה: 9 בדצמבר 2026</span>
+  </div>
+  <svg class="chart" viewBox="0 0 560 300" role="img" aria-label="מפת קווים: מארה&quot;ב וקנדה לישראל, לאירופה ולסין">
+    <rect x="0" y="0" width="560" height="300" rx="18" fill="#ffffff12"/>
+    <g stroke="#ffffff22" stroke-width="1"><path d="M0 75H560M0 150H560M0 225H560M140 0V300M280 0V300M420 0V300"/></g>
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10">
+      <path class="lane" d="M500 110 C420 60 300 70 210 100" stroke="#7fb2ff"/>
+      <path class="lane" d="M500 120 C400 170 260 190 150 175" stroke="#ffffff"/>
+      <path class="lane" d="M500 130 C470 250 200 280 60 230" stroke="#c9dcf3"/>
+    </g>
+    <g fill="#fff"><circle cx="500" cy="120" r="12"/><circle cx="210" cy="100" r="8"/><circle cx="150" cy="175" r="10"/><circle cx="60" cy="230" r="8"/></g>
+    <circle cx="150" cy="175" r="4" fill="#004aad"/>
+    <g font-family="Rubik,Arial,sans-serif" font-weight="700" font-size="17" fill="#fff" style="paint-order:stroke;stroke:#003a8a;stroke-width:5px">
+      <text x="500" y="152" text-anchor="middle">ארה"ב וקנדה</text>
+      <text x="210" y="84" text-anchor="middle">אירופה</text>
+      <text x="150" y="205" text-anchor="middle">ישראל, קו ישיר</text>
+      <text x="60" y="262" text-anchor="middle">סין</text>
+    </g>
+  </svg>
+</div></header>
+
+<div class="disc"><b>חשוב לדעת:</b> המדריכים הם מידע כללי בלבד ואינם ייעוץ משפטי, מיסויי או ייעוץ מכס. תקנות ושיעורי מס משתנים. לפני החלטה, בדקו מול הרשות המוסמכת או עמיל מכס מורשה. פריטים שמסומנים <span class="chk">לבדיקה</span> הם כאלה שלא מצאנו להם אישור רשמי עדכני.</div>
+
+<div class="toc"><nav class="wrap" aria-label="פרקי המדריך">
+  <a href="#car-process">שילוח רכב לישראל</a>
+  <a href="#car-tax">מיסוי רכב</a>
+  <a href="#car-who">מי רשאי לייבא</a>
+  <a href="#collector">רכב אספנות ויוקרה</a>
+  <a href="#allowed">מה מותר ומה דורש אישור</a>
+  <a href="#products">ניקוי, ביגוד, כלים ומזון</a>
+  <a href="#lcl">מטען חלקי לפי CBM</a>
+  <a href="#export">ייצוא מארה"ב וקנדה</a>
+  <a href="#europe">שילוח לאירופה</a>
+  <a href="#china">שילוח לסין</a>
+  <a href="#docs">מסמכים</a>
+</nav></div>
+
+<section class="band"><div class="wrap">
+  <div class="cards">
+    <a class="card" href="#car-process"><i></i><b>רכב לישראל</b><span>התהליך מהקנייה בארה"ב ועד לוחית רישוי בישראל.</span></a>
+    <a class="card" href="#car-tax"><i></i><b>כמה זה עולה במסים</b><span>מס קנייה, מע"מ ומכס, ומה משתנה ברכב חשמלי.</span></a>
+    <a class="card" href="#products"><i></i><b>יבוא מוצרים</b><span>חומרי ניקוי, ביגוד, כלי עבודה, מזון יבש ומזון לכלבים.</span></a>
+    <a class="card" href="#export"><i></i><b>ייצוא, אירופה וסין</b><span>מה צריך לפני שהמכולה יוצאת, ומה מחכה ביעד.</span></a>
+  </div>
+</div></section>
+
+<section class="band guide" id="car-process"><div class="wrap">
+  <h2>שילוח רכב לישראל: התהליך מא' ועד ת'</h2>
+  <p class="lead">רכב שנקנה בארה"ב או בקנדה עובר שלוש תחנות: רישום ייצוא במדינת המוצא, הפלגה, ושחרור ורישום בישראל. רוב העיכובים נוצרים מנייר אחד שחסר, ולכן כדאי להכין הכל לפני שהרכב מגיע למחסן.</p>
+  <div class="cols">
+    <ol class="steps">
+      <li><div><b>בודקים זכאות לפני הקנייה.</b> בישראל צריך רישיון יבוא ממשרד התחבורה לפני שהרכב מגיע ארצה. בודקים שהרכב עומד בתנאי הגיל והתקינה (ראו <a href="#car-who">מי רשאי לייבא</a>), ושאין עליו היסטוריית תאונה קשה או "טוטאל לוס".</div></li>
+      <li><div><b>מוודאים בעלות נקייה.</b> נדרשת תעודת בעלות (Title) מקורית ונקייה. רכב בליסינג או עם שעבוד יתעכב ביציאה מארה"ב ובשחרור בישראל.</div></li>
+      <li><div><b>רישום ייצוא.</b> בארה"ב מגישים את פרטי הייצוא ואת מסמכי הבעלות למכס האמריקאי לפחות 72 שעות לפני הייצוא. בקנדה מדווחים לרשות המכס הקנדית לפני הטעינה. פירוט ב<a href="#export">פרק הייצוא</a>.</div></li>
+      <li><div><b>טעינה במחסן.</b> הרכב נבדק, מצולם, נקשר ונטען במכולה. אצלנו לא יותר משני רכבים במכולה, כדי שלכל רכב יהיה מרחב וקשירה מלאה.</div></li>
+      <li><div><b>הפלגה בקו ישיר.</b> בלי החלפת אניות בנמלי ביניים, כך שהמכולה לא נפתחת ולא עוברת ידיים בדרך.</div></li>
+      <li><div><b>שחרור מהמכס בישראל.</b> עמיל מכס מגיש את הרשימון, משלמים מסים, והרכב משתחרר מהנמל.</div></li>
+      <li><div><b>בדיקת תקינה ורישום.</b> משרד התחבורה בודק את הרכב (לעולים החדשים הבדיקה נערכת במשרדי משרד התחבורה בחיפה ובחולון), ואז הרכב מקבל רישיון רכב ולוחית.</div></li>
+    </ol>
+    <aside class="side">
+      <h3>מה כדאי להכין מראש</h3>
+      <ul class="dots">
+        <li>תעודת בעלות מקורית (Title) ורישום הרכב בחו"ל</li>
+        <li>חשבונית קנייה מקורית עם יצרן, דגם, שנה, מספר שלדה ומנוע ותוספות</li>
+        <li>דוח היסטוריה (CARFAX) לרכב אמריקאי</li>
+        <li>אישור התאמה לתקן: COC אירופי, או עמידה בתקן האמריקאי FMVSS או הקנדי CMVSS</li>
+        <li>דרכון, תעודת זהות ורישיון נהיגה</li>
+        <li>פוליסת ביטוח ימי וחשבונית הובלה</li>
+      </ul>
+      <div class="tip">רכב אמריקאי צריך בדרך כלל מד מהירות בקילומטרים ופנסי איתות לפי הדרישה האירופית. שווה לבדוק את זה לפני הקנייה ולא בנמל.</div>
+    </aside>
+  </div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.nbn.org.il/life-in-israel/government-services/rights-and-benefits/importing-a-vehicle/">נפש בנפש, יבוא רכב לעולים (עודכן 2025, נבדק דצמבר 2026)</a>; <a href="https://www.cbp.gov/sites/default/files/assets/documents/2016-May/flyer-Exporting%20Used%20vehicles.pdf">CBP, Exporting Used Vehicles</a>; <a href="https://www.gov.il/he/pages/personal_import_of_vehicles">משרד התחבורה, יבוא אישי של כלי רכב</a>.</p>
+</div></section>
+
+<section class="band guide" id="car-tax"><div class="wrap">
+  <h2>מיסוי ומכס על רכב בישראל</h2>
+  <p class="lead">המס על רכב בישראל נקבע לפי ערך הרכב שהמכס קובע, ולא לפי המחיר שכתוב בחשבונית בלבד. על הערך הזה מחושב מס קנייה, ועל הסכום כולו מע"מ.</p>
+  <table class="stack">
+    <thead><tr><th>רכיב</th><th>שיעור 2026</th><th>הערות</th></tr></thead>
+    <tbody>
+      <tr><td>מס קנייה, רכב בנזין או היברידי</td><td>83% לפני הטבות</td><td>מופחת לפי "ציון ירוק" (רמת זיהום) ומערכות בטיחות. השיעור בפועל משתנה מדגם לדגם.</td></tr>
+      <tr><td>מס קנייה, רכב חשמלי</td><td>48%</td><td>עלה מ-45% ב-2025. גובה תקרת ההטבה ב-2026 מופיע במקורות שונים בסכומים שונים <span class="chk">לבדיקה</span></td></tr>
+      <tr><td>מס לעולה חדש ולתושב חוזר זכאי</td><td>50% מערך הרכב</td><td>לרכב חשמלי השיעור הרגיל (48%) נמוך יותר, ולכן ההטבה לא בשימוש ברכב חשמלי.</td></tr>
+      <tr><td>מע"מ</td><td>18%</td><td>על ערך הרכב בתוספת מס הקנייה.</td></tr>
+      <tr><td>מכס</td><td>בדרך כלל פטור לרכב מתוצרת ארה"ב או האיחוד האירופי</td><td>לפי הסכמי הסחר החופשי. ברכב מתוצרת מדינה בלי הסכם עשוי לחול מכס נוסף <span class="chk">לבדיקה</span></td></tr>
+    </tbody>
+  </table>
+  <h3>איך המכס קובע את ערך הרכב</h3>
+  <p>הערך נקבע לפי מחיר הרכב בשוק העולמי. לרכב משומש של עולה חדש המכס מפחית ערך לפי גיל: 1% לחודש בשלוש השנים הראשונות, 0.75% לחודש בשנים 4 עד 5, וכ-0.42% לחודש בשנים 6 עד 10. אם השמאי חושב שהמחיר המוצהר לא סביר, אפשר לערער בכתב, אבל זה לוקח כמה שבועות.</p>
+  <div class="tip"><b>הנוסחה בקיצור:</b> ערך הרכב, ועליו מס קנייה, ועל שניהם יחד 18% מע"מ. לא כוללים כאן אגרות נמל, עמילות מכס, בדיקת תקינה ורישוי. נשמח לחשב לכם הערכה לדגם מסוים.</div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.nbn.org.il/life-in-israel/government-services/rights-and-benefits/importing-a-vehicle/">נפש בנפש (שיעורי עולים, פחת, מע"מ 18%; נבדק דצמבר 2026)</a>; <a href="https://teslatime.co.il/ev-tax-israel-2026/">מס קנייה על רכב חשמלי 2026, החלטת ועדת הכספים</a>; <a href="https://wise.com/il/blog/personal-import-of-car-from-abroad">Wise, יבוא אישי של רכב (83% לפני הטבות)</a>; <a href="https://www.gov.il/en/service/customs-tariff">רשות המסים, תעריף המכס ומס הקנייה</a>.</p>
+</div></section>
+
+<section class="band guide" id="car-who"><div class="wrap">
+  <h2>מי רשאי לייבא רכב, ואיזה רכב</h2>
+  <div class="cols">
+    <div>
+      <h3 style="margin-top:0">יבוא אישי של תושב ישראל</h3>
+      <ul class="dots">
+        <li>כל תושב ישראל עם רישיון נהיגה ישראלי בתוקף לסוג הרכב יכול לייבא לשימוש פרטי, משפחתי או עסקי.</li>
+        <li>רכב פרטי עד 8 מושבים, רכב מסחרי קל או אופנוע.</li>
+        <li>רכב משומש: פחות מ-24 חודשים ממועד הייצור ועד לרישום בישראל.</li>
+        <li>רישיון יבוא ממשרד התחבורה מוציאים מראש, לפני שהרכב מגיע ארצה.</li>
+        <li>הרכב נשאר בבעלות המייבא לפחות שנה מהרישום בישראל.</li>
+      </ul>
+      <h3>עולים חדשים ותושבים חוזרים</h3>
+      <ul class="dots">
+        <li>רכב אחד בהטבת מס (רכב או אופנוע), בתוך שלוש שנים מהעלייה.</li>
+        <li>לרכב אין מגבלת גיל, בתנאי שמוסך מורשה בישראל מתחייב לתת לו שירות.</li>
+        <li>הרכב והמסמכים על שם העולה, ובארבע השנים הראשונות רק העולה ובן או בת הזוג נוהגים בו.</li>
+        <li>רישיון הנהיגה הזר צריך להיות בתוקף לפחות שלושה חודשים לפני העלייה, וחובה להמיר אותו לישראלי.</li>
+      </ul>
+    </div>
+    <aside class="side">
+      <h3>תקינה: אירופה או אמריקה</h3>
+      <p>הרכב צריך לעמוד בתקן האירופי (מוכח בתעודת COC) או בתקן הבטיחות האמריקאי FMVSS או הקנדי CMVSS, בלי קשר למדינת הייצור. לרכב אמריקאי מצרפים Title ודוח CARFAX מפורט.</p>
+      <p><b>לא ייכנס:</b> רכב שהוכרז "סלבג'" או אובדן גמור.</p>
+    </aside>
+  </div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.gov.il/he/pages/personal_import_of_vehicles">משרד התחבורה, יבוא אישי של כלי רכב</a>; <a href="https://wise.com/il/blog/personal-import-of-car-from-abroad">Wise, סיכום כללי היבוא האישי (נובמבר 2025)</a>; <a href="https://www.nbn.org.il/life-in-israel/government-services/rights-and-benefits/importing-a-vehicle/">נפש בנפש, עולים</a>.</p>
+</div></section>
+
+<section class="band guide" id="collector"><div class="wrap">
+  <h2>רכב אספנות ורכבי יוקרה</h2>
+  <p class="lead">רכב אספנות נכנס לישראל במסלול נפרד, עם כללים משלו. ורכב יוקרה, חדש או קלאסי, צריך שילוח שמתייחס אליו כמו אל יצירת אמנות.</p>
+  <table class="stack">
+    <thead><tr><th>תנאי</th><th>מה קובע הנוהל</th></tr></thead>
+    <tbody>
+      <tr><td>גיל</td><td>יותר מ-30 שנה משנת הייצור. בקשה אפשר להגיש מ-1 בינואר של השנה שבה הרכב מגיע לגיל 30.</td></tr>
+      <tr><td>מי מייבא</td><td>אדם פרטי, לשימוש אישי או לעבודה כעצמאי. עד 5 רכבים בשנה קלנדרית.</td></tr>
+      <tr><td>מקוריות</td><td>אסורים שינויים מבניים אחרי הייצור (מידות, משקל, הנעה, מנוע, צמיגים), חוץ מחריגים מוגדרים.</td></tr>
+      <tr><td>מה לא ייכנס</td><td>רכב עם הגה בצד ימין, רכב עם תאונה משמעותית מדווחת, וסלבג' או אובדן גמור.</td></tr>
+      <tr><td>מסמכים</td><td>רישום זר בתוקף, אישור כשירות לנסיעה, תמונות, מפרט טכני ו-CARFAX לרכב אמריקאי משנת 1981 ואילך.</td></tr>
+      <tr><td>שימוש</td><td>אסור לנסוע בכביש בין 7:00 ל-9:00 בבוקר. אסור להעביר בעלות 12 חודשים מהרישום.</td></tr>
+    </tbody>
+  </table>
+  <div class="tip"><b>איך אנחנו משלחים רכבי יוקרה:</b> לא יותר משני רכבים במכולה, קשירה בנקודות העיגון של היצרן, תיעוד מצב מצולם לפני הטעינה, מחסן סגור ומאובטח, וקו ישיר בלי החלפת אניות.</div>
+  <p class="src"><b>מקור:</b> <a href="https://www.gov.il/BlobFolder/guide/personal_import_of_vehicles/he/AgafHaRechev_Yavu_Rechev_Yavu_Ischi_Nohal_Yavu_M1-N1_004-13.pdf">משרד התחבורה, נוהל 004/13 ליבוא אישי של רכב אספנות</a> (עדכון 8 מ-11.2.2024, נבדק דצמבר 2026).</p>
+</div></section>
+
+<section class="band guide" id="allowed"><div class="wrap">
+  <h2>מה מותר לייבא לישראל ומה דורש אישור</h2>
+  <p class="lead">רוב הסחורות נכנסות לישראל בלי רישיון מיוחד. הרשימה של מה שדורש אישור קבועה ב"צו יבוא חופשי". מאז 2025 רפורמת "מה שטוב לאירופה טוב לישראל" מאפשרת להכניס הרבה מוצרים לפי התקן האירופי, על סמך הצהרת יבואן.</p>
+  <div class="cols">
+    <div>
+      <h3 style="margin-top:0">רפורמת התקינה: מה היבואן צריך לעשות</h3>
+      <ul class="dots">
+        <li>מוצרים מחולקים לשלוש קבוצות סיכון. קבוצה 3 כוללת את רוב המוצרים, כמו מחשבים, טלוויזיות ורוב מוצרי הבית.</li>
+        <li>בכל הקבוצות: הצהרת יבואן שהוא לא יודע על פגם, והתחייבות לעקוב אחרי התרעות הבטיחות של האיחוד האירופי.</li>
+        <li>בקבוצות 1 ו-2 מוסיפים הוכחה שהמוצר נמכר כחוק באיחוד, או הצהרת התאמה של היצרן.</li>
+        <li>שומרים תיק מוצר: פרטים מזהים, מסמכי יבוא, רישומי הפצה והצהרות.</li>
+        <li>הרפורמה נכנסת בשלבים בשנים 2025 עד 2027, לפי סוג המוצר.</li>
+      </ul>
+      <h3>מה נשאר לפי הכללים הישראליים</h3>
+      <ul class="dots">
+        <li>סימון בעברית לפי חוק הגנת הצרכן</li>
+        <li>התאמה של מוצרי חשמל לרשת החשמל הישראלית</li>
+        <li>מוצרים שבאים במגע עם מי שתייה</li>
+        <li>אבקות כביסה, נוזלי כלים ומכלי גז</li>
+      </ul>
+    </div>
+    <aside class="side">
+      <h3>תחומים שדורשים אישור של רגולטור</h3>
+      <ul class="dots">
+        <li><b>מזון:</b> שירות המזון במשרד הבריאות</li>
+        <li><b>מזון לבעלי חיים, בשר ומוצרים מן החי:</b> השירותים הווטרינריים</li>
+        <li><b>צמחים, זרעים ואדמה:</b> השירותים להגנת הצומח</li>
+        <li><b>תרופות, תמרוקים ותוספי תזונה:</b> משרד הבריאות</li>
+        <li><b>ציוד אלחוטי ותקשורת:</b> משרד התקשורת</li>
+        <li><b>כלי נשק, תחמושת וציוד ביטחוני:</b> רישיון מיוחד</li>
+        <li><b>חומרים מסוכנים:</b> המשרד להגנת הסביבה</li>
+        <li><b>בעלי חיים וצמחים מוגנים:</b> היתר לפי אמנת CITES</li>
+      </ul>
+      <p style="font-size:15px;color:var(--soft)">הרשימה המחייבת היא צו יבוא חופשי ועדכוניו <span class="chk">לבדיקה לכל מוצר</span></p>
+    </aside>
+  </div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.goldfarb.com/the-standards-revolution-in-israel-the-european-reform-and-its-implications-for-import/">גולדפרב גרוס זליגמן, רפורמת התקינה האירופית</a>; <a href="https://govextra.gov.il/media/ld4ez5lh/import-reform-good-for-europe-101124.pdf">משרד הכלכלה, "מה שטוב לאירופה טוב לישראל"</a>; <a href="https://importlicensing.wto.org/sites/default/files/members/70/Free%20Import%20Order%202014%20inc.%20amendments%201-7_20.01.2014.pdf">צו יבוא חופשי (נוסח ב-WTO)</a>; <a href="https://www.gov.il/en/service/approval-from-the-regulatory-commissioner-for-imported-goods">הממונה על התקינה, יבוא טובין שחל עליהם תקן</a>.</p>
+</div></section>
+
+<section class="band guide" id="products"><div class="wrap">
+  <h2>יבוא חומרי ניקוי, ביגוד, כלי עבודה ומזון</h2>
+  <p class="lead">אלה המוצרים שאנחנו משלחים כל שבוע מהחוף המזרחי של ארה"ב ומקנדה, במטען חלקי ובמכולות מלאות. לכל אחד מהם יש נקודה אחת שכדאי לבדוק לפני ההזמנה מהספק.</p>
+  <table class="stack">
+    <thead><tr><th>מוצר</th><th>מה לבדוק</th><th>מי הרגולטור</th></tr></thead>
+    <tbody>
+      <tr><td><b>חומרי ניקוי</b></td><td>לאבקות כביסה ולנוזלי כלים יש תקן ישראלי ייחודי (למשל ת"י 438 לאבקות כביסה, עם מגבלת כלורידים). פורמולה שנמכרת בארה"ב לא בהכרח עומדת בו. חומרים מסוכנים עשויים לדרוש היתר רעלים <span class="chk">לבדיקה</span></td><td>הממונה על התקינה, מכון התקנים, המשרד להגנת הסביבה</td></tr>
+      <tr><td><b>ביגוד וטקסטיל</b></td><td>סימון בעברית: הרכב הסיבים, הוראות כביסה ושם היבואן. ברוב המקרים אין צורך ברישיון יבוא <span class="chk">לבדיקה</span></td><td>הרשות להגנת הצרכן</td></tr>
+      <tr><td><b>כלי עבודה</b></td><td>כלים חשמליים ומטענים: התקן האירופי עם התאמה לרשת ולשקע הישראלי. כלים בלי חשמל בדרך כלל בלי דרישת תקינה <span class="chk">לבדיקה</span></td><td>הממונה על התקינה</td></tr>
+      <tr><td><b>מזון יבש</b></td><td>מאז 1.1.2025 אפשר לייבא לפי כללי הסימון והמידע של האיחוד האירופי. נדרשים סימון בעברית ורישום יבואן מול שירות המזון. בשר, דגים, ביצים, תוספי תזונה ומזון תינוקות לא נהנים מההקלות.</td><td>שירות המזון, משרד הבריאות</td></tr>
+      <tr><td><b>מזון לכלבים וחתולים</b></td><td>מזון עם רכיבים מן החי צריך היתר יבוא מהשירותים הווטרינריים, שמבקשים לפחות 14 ימי עבודה לפני היבוא, ממפעל מאושר בלבד, עם תעודה וטרינרית מקורית ממדינת המוצא.</td><td>השירותים הווטרינריים</td></tr>
+    </tbody>
+  </table>
+  <div class="tip"><b>מכס על סחורה מארה"ב וקנדה:</b> לישראל יש הסכמי סחר חופשי עם ארה"ב ועם קנדה, ורוב המוצרים התעשייתיים פטורים ממכס כשמוכיחים מקור (הצהרת מקור על החשבונית או תעודת מקור). מוצרי חקלאות ומזון מסוימים עדיין חייבים במכס או במכסות <span class="chk">לבדיקה לכל מוצר</span></div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.gov.il/BlobFolder/generalpage/yevu-mazon-baaley-haim-2024/he/import_import-of-food-for-animals_yevu-mazon-baaley-haim-2024.pdf">השירותים הווטרינריים, יבוא מזון לבעלי חיים (בתוקף מ-15.4.2024)</a>; <a href="https://www.goldfarb.com/the-new-food-reform-entering-into-force-in-2025/">רפורמת המזון 2025</a>; <a href="https://www.chamber.org.il/foreigntrade/1109/1112/117294/">לשכת המסחר, ת"י 438 אבקות כביסה (2020)</a>; <a href="https://www.trade.gov/us-israel-free-trade-agreement">הסכם הסחר ארה"ב-ישראל</a>; <a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/israel/fta-ale/text-texte/02.aspx?lang=eng">הסכם הסחר קנדה-ישראל</a>.</p>
+</div></section>
+
+<section class="band guide" id="lcl"><div class="wrap">
+  <h2>מטען חלקי (LCL) או מכולה מלאה (FCL)</h2>
+  <div class="cols">
+    <div>
+      <p>במטען חלקי משלמים לפי הנפח שהסחורה תופסת במכולה, ביחידות CBM (מטר מעוקב). מודדים כל משטח או קרטון: אורך כפול רוחב כפול גובה, במטרים, ומכפילים במספר היחידות.</p>
+      <p><b>דוגמה:</b> משטח של 1.2 על 1.0 מטר בגובה 1.5 מטר תופס 1.8 CBM. חמישה משטחים כאלה הם 9 CBM.</p>
+      <p>בשילוח ימי נהוג גם לבדוק משקל: אם המטען כבד במיוחד ביחס לנפחו, החיוב יכול להיות לפי משקל (בדרך כלל טון אחד נחשב כ-1 CBM). זה נקרא W/M.</p>
+      <h3>מתי מכולה מלאה משתלמת</h3>
+      <p>כשהנפח מתקרב לחצי מכולת 20 רגל, כדאי לבקש הצעה לשתי האפשרויות. מכולה מלאה נטענת ונחתמת אצלנו, נפתחת רק אצלכם, ומשתחררת לרוב מהר יותר כי לא מחכה לפריקה של מטענים אחרים.</p>
+    </div>
+    <aside class="side">
+      <h3>נפח מכולה בקירוב</h3>
+      <table>
+        <thead><tr><th>מכולה</th><th>נפח פנימי</th></tr></thead>
+        <tbody>
+          <tr><td>20 רגל</td><td>כ-33 CBM</td></tr>
+          <tr><td>40 רגל</td><td>כ-67 CBM</td></tr>
+          <tr><td>40 רגל גבוהה</td><td>כ-76 CBM</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:15px;color:var(--soft)">הנפח שאפשר לנצל בפועל קטן יותר, תלוי באריזה ובמשטחים.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band guide" id="export"><div class="wrap">
+  <h2>ייצוא מארה"ב וקנדה: מה צריך לפני שהמכולה יוצאת</h2>
+  <table class="stack">
+    <thead><tr><th>מדינה</th><th>רכב</th><th>סחורה</th></tr></thead>
+    <tbody>
+      <tr><td><b>ארה"ב</b></td><td>הגשת פרטי ייצוא (EEI) במערכת AES וקבלת מספר ITN, והצגת תעודת הבעלות המקורית בנמל, לפחות 72 שעות לפני הייצוא, בלי קשר לערך או למצב הרכב. קנס על הגשה מאוחרת או שגויה יכול להגיע ל-10,000 דולר להפרה.</td><td>הגשת EEI ב-AES נדרשת בדרך כלל למשלוח שערכו מעל 2,500 דולר לקוד מכס, או כשנדרש רישיון ייצוא <span class="chk">לבדיקה</span>. מוצרים מסוימים כפופים לבקרת ייצוא אמריקאית.</td></tr>
+      <tr><td><b>קנדה</b></td><td>רכב שיוצא לייצוא קבוע ליעד שאינו ארה"ב מדווח לרשות המכס הקנדית (CBSA) עם מספר השלדה, בכל ערך.</td><td>דיווח במערכת CERS. במשלוח ימי, לפחות 48 שעות לפני הטעינה. סחורה מסחרית לא מוגבלת בשווי מתחת ל-2,000 דולר קנדי פטורה מדיווח.</td></tr>
+    </tbody>
+  </table>
+  <p class="src"><b>מקורות:</b> <a href="https://www.cbp.gov/sites/default/files/assets/documents/2016-May/flyer-Exporting%20Used%20vehicles.pdf">CBP, Exporting Used Vehicles</a>; <a href="https://www.ecfr.gov/current/title-19/chapter-I/part-192">19 CFR Part 192</a>; <a href="https://www.cbsa-asfc.gc.ca/publications/dm-md/d20/d20-1-1-eng.html">CBSA, Memorandum D20-1-1 (נבדק דצמבר 2026)</a>.</p>
+</div></section>
+
+<section class="band guide" id="europe"><div class="wrap">
+  <h2>שילוח לאירופה</h2>
+  <div class="cols">
+    <div>
+      <h3 style="margin-top:0">רכב מארה"ב לאיחוד האירופי</h3>
+      <ul class="dots">
+        <li><b>מכס 0% על רכב מתוצרת ארה"ב</b> מאז 1 ביולי 2026, לפי תקנה (EU) 2026/1455, עד סוף 2029. צריך להוכיח שהרכב יוצר בארה"ב. רכב שנקנה בארה"ב אבל יוצר במקום אחר משלם את המכס הרגיל.</li>
+        <li><b>מכס רגיל:</b> 10% על רכב נוסעים.</li>
+        <li><b>מע"מ:</b> לפי מדינת היעד, בדרך כלל 19% עד 25%.</li>
+        <li><b>רכב היסטורי</b> (30 שנה ומעלה, מקורי): ברוב המדינות פטור ממכס ומע"מ מופחת. בהולנד, למשל, 9%.</li>
+        <li><b>העברת מגורים:</b> פטור ממכס וממע"מ למי שגר מחוץ לאיחוד לפחות 12 חודשים והחזיק ברכב לפחות 6 חודשים.</li>
+        <li>הרישום עצמו נעשה לפי הכללים של כל מדינה.</li>
+      </ul>
+    </div>
+    <aside class="side">
+      <h3>סחורה לאירופה</h3>
+      <ul class="dots">
+        <li>היבואן באיחוד צריך מספר EORI.</li>
+        <li>מוצרים רבים מחויבים בסימון CE ובהצהרת התאמה.</li>
+        <li>מזון ומוצרים מן החי נכנסים דרך נקודת ביקורת גבול עם תעודות בריאות.</li>
+        <li>על רוב הסחורה התעשייתית מתוצרת ארה"ב חל היום מכס 0% לפי אותה תקנה, עם הוכחת מקור.</li>
+      </ul>
+    </aside>
+  </div>
+  <p class="src"><b>מקורות:</b> <a href="https://www.wcshipping.com/blog/us-car-imports-europe-0-percent-duty-turnberry-deal">ניתוח תקנה (EU) 2026/1455</a>; <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601461">EUR-Lex, העיתון הרשמי של האיחוד</a>; <a href="https://sclrotterdam.com/en/news/import-duties-car-america-0-percent/">SCL Rotterdam, מכס ומע"מ על רכב בהולנד (יולי 2026)</a>.</p>
+</div></section>
+
+<section class="band guide" id="china"><div class="wrap">
+  <h2>שילוח לסין</h2>
+  <p class="lead">סין היא היעד עם הכללים המשתנים ביותר ברשימה. שיעורי המכס על סחורה אמריקאית השתנו כמה פעמים בשנתיים האחרונות, ולכן בודקים מחדש לפני כל משלוח.</p>
+  <table class="stack">
+    <thead><tr><th>נושא</th><th>מצב בדצמבר 2026</th></tr></thead>
+    <tbody>
+      <tr><td>מכס על רכב נוסעים</td><td>15% בסיס, ועליו מס צריכה של 1% עד 40% לפי נפח המנוע, ומע"מ 13% <span class="chk">לבדיקה</span></td></tr>
+      <tr><td>מכס נוסף על סחורה מתוצרת ארה"ב</td><td>10% בתוקף. תוספת של 24% מושעית עד 10 בינואר 2027.</td></tr>
+      <tr><td>רכב משומש</td><td>ככלל, סין לא מתירה יבוא רכב משומש <span class="chk">לבדיקה</span></td></tr>
+      <tr><td>אישורים למוצרים</td><td>מוצרים ברשימה מחויבים בתו CCC לפני המשלוח. יצרני מזון בחו"ל נרשמים מראש במכס הסיני (GACC). סימון בסינית חובה.</td></tr>
+    </tbody>
+  </table>
+  <p class="src"><b>מקורות:</b> <a href="https://edgeconsultancykw.com/china-extends-24-percent-us-tariff-suspension-two-months-keeps-10-percent-november-2026/">הודעת ועדת תעריפי המכס של סין מס' 6/2026 (9.11.2026)</a>; <a href="https://www.trade.gov/knowledge-product/china-prohibited-and-restricted-imports">trade.gov, יבוא מוגבל ואסור לסין</a>; <a href="https://en.wikipedia.org/wiki/China_Compulsory_Certificate">CCC</a>.</p>
+</div></section>
+
+<section class="band guide" id="docs"><div class="wrap">
+  <h2>המסמכים שכל משלוח צריך</h2>
+  <div class="cards">
+    <div class="card"><i></i><b>חשבונית מסחרית</b><span>מוכר, קונה, תיאור מדויק, כמויות, מחיר, תנאי מסירה (Incoterms).</span></div>
+    <div class="card"><i></i><b>רשימת אריזה</b><span>מה יש בכל קרטון ומשטח, משקלים ונפחים.</span></div>
+    <div class="card"><i></i><b>שטר מטען</b><span>מונפק על ידי המוביל הימי, ומשמש לשחרור הסחורה ביעד.</span></div>
+    <div class="card"><i></i><b>הוכחת מקור</b><span>הצהרת מקור או תעודת מקור, כדי ליהנות מפטור מכס לפי הסכם הסחר.</span></div>
+  </div>
+  <p style="margin-top:18px">לפי הסחורה מוסיפים: היתרי יבוא, תעודות וטרינריות או בריאות, הצהרות התאמה ותעודת ביטוח ימי.</p>
+</div></section>
+
+<section class="band cta"><div class="wrap">
+  <h2>יש לכם שאלה שלא מופיעה כאן?</h2>
+  <p>הצוות שלנו מלווה יבואנים ובעלי רכבים כל שבוע, מארה"ב וקנדה לישראל, לאירופה ולמזרח התיכון. ספרו לנו מה אתם רוצים לשלח, ונחזור אליכם עם תשובה ברורה והצעת מחיר.</p>
+  <a class="btn" href="index.html#join">דברו עם מומחה</a>
+</div></section>
+
+<footer><div class="wrap">המדריכים הם מידע כללי ואינם ייעוץ משפטי, מיסויי או ייעוץ מכס. עודכן לאחרונה: 9 בדצמבר 2026. © BH Blue Sky Shipping Inc.</div></footer>
+<script src="a11y.js"></script>
+</body>
+</html>
