@@ -469,3 +469,9 @@ nav a.navcta{display:inline-flex;align-items:center;color:#fff!important;border:
 nav a.navcta:hover,nav a.navcta.on{background:#f6dcae;color:#0a2350!important;text-shadow:none}
 @media(max-width:900px){nav a.navcta{order:1;margin-inline-start:auto;padding:5px 14px;font-size:14px}nav .langs{order:2;margin-inline-start:0!important}}
 @media(max-width:900px){.hero.home .hbtn{display:none!important}}
+
+/* links from the services tab to the page of each service (22 Dec) */
+.svc h3 a{color:inherit!important;text-decoration:none;border-bottom:1px solid rgba(246,220,174,.7)}
+.svc h3 a:hover,.svc h3 a:focus-visible{color:#f6dcae!important}
+.svc-more{margin-top:32px;font-size:18px;color:#fff}
+.svc-more a{color:#f6dcae}
